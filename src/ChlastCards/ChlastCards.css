@@ -1,3 +1,6 @@
 .ChlastCards * {
   color: white;
+}
+.ChlastCards .image-shower__image > img {
+  border-radius: 0.5rem;
 }/*# sourceMappingURL=ChlastCards.css.map */

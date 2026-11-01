@@ -6,12 +6,17 @@
   display: flex;
   width: 100%;
 }
+@media screen and (max-width: 670px) {
+  .ChlastCards__karty__content {
+    display: block;
+  }
+}
 .ChlastCards__karty__edition {
   width: calc(100% - 200px);
 }
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 670px) {
   .ChlastCards__karty__edition {
-    width: calc(100% - 100px);
+    width: 100%;
   }
 }
 .ChlastCards__karty__heading {
@@ -23,9 +28,14 @@
   justify-content: center;
   gap: 16px;
 }
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 800px) {
   .ChlastCards__karty__grid {
-    grid-template-columns: repeat(auto-fill, 200px);
+    grid-template-columns: repeat(auto-fill, 225px);
+  }
+}
+@media screen and (max-width: 670px) {
+  .ChlastCards__karty__grid {
+    grid-template-columns: repeat(auto-fill, 300px);
   }
 }
 .ChlastCards__karty__card {

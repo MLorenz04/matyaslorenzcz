@@ -64,3 +64,27 @@ html,
 body {
   background-color: white;
 }
+
+nav > a:nth-child(1n) {
+  animation: rollDown 1s ease 0.25s 1 normal forwards;
+}
+
+nav > a:nth-child(2n) {
+  animation: rollDown 1s ease 0.5s 1 normal forwards;
+}
+
+nav > a:nth-child(3n) {
+  animation: rollDown 1s ease 0.75s 1 normal forwards;
+}
+
+nav > a:nth-child(4n) {
+  animation: rollDown 1s ease 1s 1 normal forwards;
+}
+
+nav > a:nth-child(5n) {
+  animation: rollDown 1s ease 1.25s 1 normal forwards;
+}
+
+img:not(.image-shower img) {
+  cursor: pointer;
+}

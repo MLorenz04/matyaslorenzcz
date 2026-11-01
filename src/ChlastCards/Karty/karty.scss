@@ -7,13 +7,17 @@
     &__content {
       display: flex;
       width: 100%;
+
+      @media screen and (max-width: 670px) {
+        display: block;
+      }
     }
 
     &__edition {
       width: calc(100% - 200px);
 
-      @media screen and (max-width: 500px) {
-        width: calc(100% - 100px);
+      @media screen and (max-width: 670px) {
+        width: calc(100%);
       }
     }
 
@@ -27,8 +31,12 @@
       justify-content: center;
       gap: 16px;
 
-      @media screen and (max-width: 500px) {
-        grid-template-columns: repeat(auto-fill, 200px);
+      @media screen and (max-width: 800px) {
+        grid-template-columns: repeat(auto-fill, 225px);
+      }
+
+      @media screen and (max-width: 670px) {
+        grid-template-columns: repeat(auto-fill, 300px);
       }
     }
 

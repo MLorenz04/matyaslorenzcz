@@ -1,3 +1,9 @@
-.ChlastCards * {
-  color: white;
+.ChlastCards {
+  * {
+    color: white;
+  }
+
+  .image-shower__image > img {
+    border-radius: 0.5rem;
+  }
 }

@@ -11,7 +11,7 @@ export default function Navbar() {
         {" "}
         Básně{" "}
       </a>
-      <a className="--green" href="/chlastCards">
+      <a className="--green" href="/ChlastCards">
         {" "}
         ChlastCards{" "}
       </a>

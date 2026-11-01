@@ -20,12 +20,6 @@
   text-decoration: none;
   opacity: 0;
 }
-.ChlastCards nav a:nth-child(1n) {
-  animation: rollDown 1s ease 0.25s 1 normal forwards;
-}
-.ChlastCards nav a:nth-child(2n) {
-  animation: rollDown 1s ease 0.5s 1 normal forwards;
-}
 .ChlastCards nav a :visited {
   text-decoration: none;
 }

@@ -14,6 +14,6 @@ exports.__esModule = true;
 var jsx_runtime_1 = require("react/jsx-runtime");
 require("./navbar.css");
 function Navbar() {
-    return ((0, jsx_runtime_1.jsxs)("nav", __assign({ className: "--green" }, { children: [(0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/" }, { children: [" ", "Dom\u016F"] })), (0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/basne" }, { children: [" ", "B\u00E1sn\u011B", " "] })), (0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/chlastCards" }, { children: [" ", "ChlastCards", " "] }))] })));
+    return ((0, jsx_runtime_1.jsxs)("nav", __assign({ className: "--green" }, { children: [(0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/" }, { children: [" ", "Dom\u016F"] })), (0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/basne" }, { children: [" ", "B\u00E1sn\u011B", " "] })), (0, jsx_runtime_1.jsxs)("a", __assign({ className: "--green", href: "/ChlastCards" }, { children: [" ", "ChlastCards", " "] }))] })));
 }
 exports["default"] = Navbar;

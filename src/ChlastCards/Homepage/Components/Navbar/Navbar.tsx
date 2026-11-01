@@ -7,11 +7,11 @@ export default function ChlastCardsNavbar() {
         {" "}
         Domů
       </a>
-      <a className="--white" href="/chlastCards/karty">
+      <a className="--white" href="/ChlastCards/karty">
         {" "}
         Karty{" "}
       </a>
-      <a className="--white" href="/chlastCards/Pravidla.pdf">
+      <a className="--white" href="/ChlastCards/Pravidla.pdf">
         {" "}
         Pravidla{" "}
       </a>

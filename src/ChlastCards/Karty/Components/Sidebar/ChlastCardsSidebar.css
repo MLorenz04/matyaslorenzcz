@@ -1,9 +1,9 @@
 .ChlastCards__karty__sidebar {
   width: 200px;
 }
-@media screen and (max-width: 500px) {
+@media screen and (max-width: 670px) {
   .ChlastCards__karty__sidebar {
-    width: 100px;
+    width: 100%;
   }
 }
 .ChlastCards__karty__sidebar__header {
