@@ -4,6 +4,7 @@ import Homepage from "./Homepage/Homepage";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import ChlastCardsHomepage from "./ChlastCards/Homepage/Homepage";
 import Karty from "./ChlastCards/Karty/Karty";
+import Basne from "./Basne/Basne";
 
 function App() {
   return (
@@ -20,6 +21,9 @@ function App() {
         <Routes>
           <Route path="/ChlastCards" element={<ChlastCardsHomepage />}></Route>
           <Route path="/ChlastCards/karty" element={<Karty />}></Route>
+        </Routes>
+        <Routes>
+          <Route path="/Basne" element={<Basne />}></Route>
         </Routes>
       </BrowserRouter>
     </body>
