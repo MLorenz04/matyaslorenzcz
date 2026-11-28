@@ -6,6 +6,11 @@
   height: 100vh;
   position: relative;
 }
+@media screen and (max-width: 700px) {
+  .ChlastCards__headshot {
+    height: 90vh;
+  }
+}
 .ChlastCards__headshot h1 {
   color: white;
   font-size: 5rem;
@@ -24,12 +29,68 @@
   flex-direction: column;
   justify-content: center;
   margin-left: 4rem;
+  margin-right: 4rem;
+}
+@media screen and (max-width: 1300px) {
+  .ChlastCards__headshot__content {
+    display: block;
+    text-align: center;
+  }
+  .ChlastCards__headshot__content h1 {
+    padding-top: 5rem;
+    padding-bottom: 0.5rem;
+  }
+}
+@media screen and (max-width: 700px) {
+  .ChlastCards__headshot__content {
+    display: block;
+    text-align: center;
+    height: 90vh;
+  }
+  .ChlastCards__headshot__content h1 {
+    padding-top: 5rem;
+    font-size: 3rem;
+  }
+  .ChlastCards__headshot__content h2 {
+    font-size: 1.5rem;
+  }
+}
+@media screen and (max-width: 500px) {
+  .ChlastCards__headshot__content {
+    display: block;
+    text-align: center;
+    margin-left: 2rem;
+    margin-right: 2rem;
+  }
 }
 .ChlastCards__headshot img {
   position: absolute;
   right: 10%;
   top: 12.5%;
   height: 75%;
+}
+@media screen and (max-width: 1300px) {
+  .ChlastCards__headshot img {
+    position: initial;
+    text-align: center;
+    top: 0;
+  }
+}
+@media screen and (max-width: 700px) {
+  .ChlastCards__headshot img {
+    position: initial;
+    text-align: center;
+    top: 0;
+    height: 70%;
+  }
+}
+@media screen and (max-width: 500px) {
+  .ChlastCards__headshot img {
+    position: initial;
+    text-align: center;
+    top: 0;
+    height: 60%;
+  }
 }
 .ChlastCards__section {
   width: 100%;
@@ -40,10 +101,25 @@
   display: flex;
   flex-direction: column;
   margin-left: 4rem;
+  margin-right: 4rem;
+}
+@media screen and (max-width: 700px) {
+  .ChlastCards__section__content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+  }
+  .ChlastCards__section__content h2 {
+    margin-bottom: 0.2rem;
+  }
 }
 .ChlastCards__section p {
   margin: 0.8rem 0;
   font-size: 1.3rem;
+}
+@media screen and (max-width: 500px) {
+  .ChlastCards__section p {
+    font-size: 1rem;
+  }
 }
 
 .--white {

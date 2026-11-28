@@ -14,6 +14,17 @@
 .homepage nav a :visited {
   text-decoration: none;
 }
+@media screen and (max-width: 500px) {
+  .homepage nav {
+    padding-left: 1rem;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+  }
+  .homepage nav a {
+    font-size: 1rem;
+  }
+}
 @keyframes rollDown {
   0% {
     opacity: 0;

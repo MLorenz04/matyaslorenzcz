@@ -10,8 +10,8 @@ export default function ChlastCardsHomepage() {
         <div className="ChlastCards__headshot__content">
           <h1> ChlastCards </h1>
           <h2> Hra pro opravdové fajnšmekry! </h2>
+          <img src={chlastCards} />
         </div>
-        <img src={chlastCards} />
       </section>
       <section className="ChlastCards__section">
         <div className="ChlastCards__section__content">

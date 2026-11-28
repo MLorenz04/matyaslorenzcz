@@ -17,12 +17,25 @@
   margin-top: 4rem;
   font-weight: 700;
 }
+@media screen and (max-width: 500px) {
+  .homepage .headshot__header {
+    font-size: 1.8rem;
+    margin-top: 1rem;
+    margin-bottom: 0;
+  }
+}
 .homepage .headshot__title {
   opacity: 0;
   animation: flowRight 1s ease 0.25s 1 normal forwards;
   margin-top: 0;
   font-size: 1.8rem;
   font-weight: 600;
+}
+@media screen and (max-width: 500px) {
+  .homepage .headshot__title {
+    font-size: 1.25rem;
+    margin-top: 0.25rem;
+  }
 }
 .homepage .headshot__img {
   position: absolute;
@@ -35,12 +48,25 @@
 .homepage .headshot__fancy {
   position: relative;
   top: 1rem;
+  opacity: 0;
+  animation: appear 0.5s ease 0.75s 1 normal forwards;
 }
 .homepage .headshot__fancy__left {
   left: 1rem;
 }
 .homepage .headshot__fancy__right {
   right: 1rem;
+}
+@media screen and (max-width: 500px) {
+  .homepage .headshot__fancy {
+    width: 3.5rem;
+  }
+  .homepage .headshot__fancy__left {
+    left: 0rem;
+  }
+  .homepage .headshot__fancy__right {
+    right: 0rem;
+  }
 }
 .homepage .divider {
   background-color: #315215;

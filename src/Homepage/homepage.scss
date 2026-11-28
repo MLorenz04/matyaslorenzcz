@@ -19,6 +19,12 @@
       margin-bottom: 0;
       margin-top: 4rem;
       font-weight: 700;
+
+      @media screen and (max-width: 500px) {
+        font-size: 1.8rem;
+        margin-top: 1rem;
+        margin-bottom: 0;
+      }
     }
 
     &__title {
@@ -27,6 +33,11 @@
       margin-top: 0;
       font-size: 1.8rem;
       font-weight: 600;
+
+      @media screen and (max-width: 500px) {
+        font-size: 1.25rem;
+        margin-top: 0.25rem;
+      }
     }
 
     &__img {
@@ -41,6 +52,8 @@
     &__fancy {
       position: relative;
       top: 1rem;
+      opacity: 0;
+      animation: appear 0.5s ease 0.75s 1 normal forwards;
 
       &__left {
         left: 1rem;
@@ -48,6 +61,18 @@
 
       &__right {
         right: 1rem;
+      }
+
+      @media screen and (max-width: 500px) {
+        width: 3.5rem;
+
+        &__left {
+          left: 0rem;
+        }
+
+        &__right {
+          right: 0rem;
+        }
       }
     }
   }
