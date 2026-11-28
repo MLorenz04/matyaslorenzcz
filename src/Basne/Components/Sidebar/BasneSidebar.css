@@ -1,22 +1,27 @@
-.Basne__karty__sidebar {
+.Basne__sidebar {
   width: 200px;
 }
 @media screen and (max-width: 670px) {
-  .Basne__karty__sidebar {
+  .Basne__sidebar {
     width: 100%;
   }
 }
-.Basne__karty__sidebar__header {
+.Basne__sidebar__header {
   text-align: center;
 }
-.Basne__karty__sidebar__link {
+.Basne__sidebar__link {
   cursor: pointer;
   width: calc(100% - 1rem);
   padding-left: 1rem;
   font-weight: 800;
-  color: rgb(162, 161, 161);
+  color: rgb(236, 231, 231);
 }
-.Basne__karty__sidebar__link__selected {
+.Basne__sidebar__link__selected {
   transition: color 0.3s;
+  background-color: white;
+  color: white;
+}
+.Basne__sidebar h2 {
+  text-align: center;
   color: white;
 }/*# sourceMappingURL=BasneSidebar.css.map */

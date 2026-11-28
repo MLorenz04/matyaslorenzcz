@@ -1,1 +1,11 @@
-/*# sourceMappingURL=basne.css.map */
+.Basne {
+  background-color: #315215;
+  width: 100%;
+  height: 100vh;
+}
+.Basne nav a {
+  color: white;
+}
+.Basne nav a:visited {
+  color: white;
+}/*# sourceMappingURL=basne.css.map */

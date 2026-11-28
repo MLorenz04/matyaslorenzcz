@@ -1,0 +1,17 @@
+@use "../variables.scss";
+
+.Basne {
+  background-color: variables.$green;
+  width: 100%;
+  height: 100vh;
+
+  nav {
+    a {
+      color: white;
+
+      &:visited {
+        color: white;
+      }
+    }
+  }
+}

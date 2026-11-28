@@ -1,23 +1,32 @@
-.Basne__karty__sidebar {
-  width: 200px;
+.Basne {
+  &__sidebar {
+    width: 200px;
 
-  @media screen and (max-width: 670px) {
-    width: 100%;
-  }
+    @media screen and (max-width: 670px) {
+      width: 100%;
+    }
 
-  &__header {
-    text-align: center;
-  }
+    &__header {
+      text-align: center;
+    }
 
-  &__link {
-    cursor: pointer;
-    width: calc(100% - 1rem);
-    padding-left: 1rem;
-    font-weight: 800;
-    color: rgb(162, 161, 161);
+    &__link {
+      cursor: pointer;
+      width: calc(100% - 1rem);
+      padding-left: 1rem;
+      font-weight: 800;
+      color: rgb(236, 231, 231);
 
-    &__selected {
-      transition: color 0.3s;
+      &__selected {
+        transition: color 0.3s;
+
+        background-color: white;
+        color: variables.$green;
+      }
+    }
+
+    h2 {
+      text-align: center;
       color: white;
     }
   }

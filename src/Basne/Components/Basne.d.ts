@@ -1,4 +1,4 @@
 export type Basen = {
-  poem: string;
+  content: string;
   title: string;
 };
