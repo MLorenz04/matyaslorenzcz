@@ -1,5 +1,6 @@
 .Basne__sidebar {
-  width: 200px;
+  width: 300px;
+  display: flex;
 }
 @media screen and (max-width: 670px) {
   .Basne__sidebar {
@@ -19,9 +20,18 @@
 .Basne__sidebar__link__selected {
   transition: color 0.3s;
   background-color: white;
-  color: white;
+  color: #113d10;
 }
 .Basne__sidebar h2 {
   text-align: center;
   color: white;
+}
+.Basne__sidebar img {
+  height: calc(100vh - 69px);
+  position: absolute;
+  z-index: 0;
+}
+.Basne__sidebar__content {
+  position: relative;
+  z-index: 1;
 }/*# sourceMappingURL=BasneSidebar.css.map */

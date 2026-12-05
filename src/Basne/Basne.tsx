@@ -11,6 +11,10 @@ import { supabase } from "../hooks/database";
 /* Typy */
 import { Basen } from "./Components/Basne";
 
+/* Obrázka */
+import flower from "./Images/Flower.png";
+
+/* CSS */
 import "./basne.css";
 
 /**
@@ -26,8 +30,6 @@ export default function Basne() {
       const { data, error } = await supabase.from("Basen").select("*");
 
       setBasne(data ?? []);
-      console.log(error);
-      console.log(data);
     }
     download_data();
   }, []);
@@ -40,12 +42,16 @@ export default function Basne() {
         <BasneSidebar basne={basne} outsideBasen={currentPoem} outsideBasenSetter={setCurrentPoem} />
 
         {currentPoem && (
-          <>
-            <h2 className="ChlastCards__karty__heading"> {currentPoem.title} </h2>
-            <div className="ChlastCards__karty__content">
+          <section>
+            <h2 className="Basne__basen__heading">
+              {" "}
+              <img className="Basne__basen__heading__flower" src={flower} />
+              {currentPoem.title} <img className="Basne__basen__heading__flower" src={flower} />
+            </h2>
+            <div className="Basne__basen__content">
               <pre>{currentPoem.content}</pre>
             </div>
-          </>
+          </section>
         )}
       </div>
     </section>

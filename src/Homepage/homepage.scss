@@ -1,6 +1,10 @@
 @use "../variables.scss";
 
 .homepage {
+  * {
+    font-family: "Charm", cursive;
+    font-style: normal;
+  }
   .headshot {
     text-align: center;
     width: 100%;
@@ -51,16 +55,19 @@
 
     &__fancy {
       position: relative;
-      top: 1rem;
       opacity: 0;
       animation: appear 0.5s ease 0.75s 1 normal forwards;
 
       &__left {
         left: 1rem;
+        top: 0rem;
+        width: 5rem;
       }
 
       &__right {
         right: 1rem;
+        top: 0.4rem;
+        width: 5rem;
       }
 
       @media screen and (max-width: 500px) {

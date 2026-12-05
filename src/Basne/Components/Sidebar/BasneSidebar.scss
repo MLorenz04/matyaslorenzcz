@@ -1,6 +1,8 @@
+@use "../../../variables.scss";
 .Basne {
   &__sidebar {
-    width: 200px;
+    width: 300px;
+    display: flex;
 
     @media screen and (max-width: 670px) {
       width: 100%;
@@ -28,6 +30,17 @@
     h2 {
       text-align: center;
       color: white;
+    }
+
+    img {
+      height: calc(100vh - 69px);
+      position: absolute;
+      z-index: 0;
+    }
+
+    &__content {
+      position: relative;
+      z-index: 1;
     }
   }
 }

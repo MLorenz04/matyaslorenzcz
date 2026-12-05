@@ -1,6 +1,10 @@
 @use "../../variables.scss";
 
 .ChlastCards {
+  * {
+    font-family: "Montserrat", cursive;
+    font-style: normal;
+  }
   background-color: variables.$black;
   &__headshot {
     width: 100%;

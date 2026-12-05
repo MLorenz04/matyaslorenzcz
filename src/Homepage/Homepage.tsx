@@ -1,7 +1,7 @@
 import "./homepage.css";
 import headshot from "./Images/headshot2.png";
-import leftFancy from "./Images/LeftNameFancy.png";
-import rightFancy from "./Images/RightNameFancy.png";
+import leftFancy from "./Images/LeftFancy.png";
+import rightFancy from "./Images/RightFancy.png";
 import Navbar from "./Components/Navbar/Navbar";
 export default function Homepage() {
   return (

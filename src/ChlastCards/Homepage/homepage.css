@@ -1,3 +1,7 @@
+.ChlastCards * {
+  font-family: "Montserrat", cursive;
+  font-style: normal;
+}
 .ChlastCards {
   background-color: #1d1d1d;
 }
