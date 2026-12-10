@@ -2,9 +2,11 @@
 
 .Basne {
   * {
-    font-family: "Charm", cursive;
+    font-family: "Lorenz", cursive;
     font-weight: 900;
     font-style: normal;
+    letter-spacing: 2px;
+    word-spacing: -2px;
   }
 
   background-color: variables.$green;
@@ -22,13 +24,39 @@
   }
 
   &__basen {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+
     &__heading {
       color: white;
       text-align: center;
+
+      @media screen and (max-width: 600px) {
+        margin: 1.5rem 0 0.5rem;
+      }
+
       &__flower {
         width: 2rem;
         margin-left: 1rem;
         margin-right: 1rem;
+      }
+    }
+
+    &__content {
+      @media screen and (max-width: 600px) {
+        width: 100%;
+
+        pre {
+          font-size: 1rem;
+          margin-left: 5%;
+          margin-right: 5%;
+          width: 90%;
+          word-break: break-all;
+          white-space: pre-wrap;
+          overflow-wrap: break-word;
+        }
       }
     }
   }
@@ -37,6 +65,10 @@
     background-color: variables.$green;
     display: flex;
     color: white;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
+
+    @media screen and (max-width: 600px) {
+      display: block;
+    }
   }
 }

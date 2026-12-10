@@ -2,16 +2,18 @@
   width: 300px;
   display: flex;
 }
-@media screen and (max-width: 670px) {
-  .Basne__sidebar {
-    width: 100%;
-  }
-}
 .Basne__sidebar__header {
   text-align: center;
 }
+.Basne__sidebar__header__flower {
+  width: 2rem;
+  margin-left: 1rem;
+  top: 0.5rem;
+  right: 1px;
+}
 .Basne__sidebar__link {
   cursor: pointer;
+  position: relative;
   width: calc(100% - 1rem);
   padding-left: 1rem;
   font-weight: 800;
@@ -19,19 +21,104 @@
 }
 .Basne__sidebar__link__selected {
   transition: color 0.3s;
-  background-color: white;
-  color: #113d10;
 }
 .Basne__sidebar h2 {
   text-align: center;
   color: white;
 }
-.Basne__sidebar img {
+.Basne__sidebar__flower {
   height: calc(100vh - 69px);
   position: absolute;
   z-index: 0;
+  right: 0;
+  top: 0;
 }
 .Basne__sidebar__content {
+  width: 300px;
+  max-width: 300px;
   position: relative;
   z-index: 1;
+}
+@media screen and (max-width: 600px) {
+  .Basne #sidebar {
+    display: none !important;
+  }
+}
+@media screen and (min-width: 600px) {
+  .Basne #popup {
+    display: none !important;
+  }
+}
+.Basne .Mobile__sidebar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.Basne .Mobile__sidebar__overlay {
+  background-color: #113d10;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+}
+.Basne .Mobile__sidebar__next-or-prev-poem {
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  color: rgb(189, 185, 185);
+  width: 5rem;
+}
+.Basne .Mobile__sidebar__next-or-prev-poem__left {
+  text-align: right;
+}
+.Basne .Mobile__sidebar__next-or-prev-poem__right {
+  text-align: left;
+}
+.Basne .Mobile__sidebar__header {
+  color: white;
+}
+.Basne .Mobile__sidebar__link {
+  color: white;
+  padding: 0;
+  margin: 0;
+  padding-bottom: 0.5rem;
+}
+.Basne .Mobile__sidebar__button {
+  background-color: transparent;
+  border: none;
+  font-size: 1.6rem;
+  width: 5rem;
+  margin: 0rem 1.5rem;
+}
+.Basne .Mobile__sidebar__button span {
+  color: white;
+}
+.Basne .Popup__overlay {
+  position: absolute;
+  background-color: #113d10;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.Basne .Popup__header {
+  text-align: center;
+  color: white;
+}
+.Basne .Popup__content {
+  display: grid;
+  font-size: 1rem;
+  color: white;
+  grid-template-columns: repeat(auto-fill, 100px);
+}
+.Basne .Popup__basen {
+  margin: 0.4rem 1rem;
+  color: white;
+}
+.Basne .Popup__button {
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  margin: 1rem 1rem;
 }/*# sourceMappingURL=BasneSidebar.css.map */

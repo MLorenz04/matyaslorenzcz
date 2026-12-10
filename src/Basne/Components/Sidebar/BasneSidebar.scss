@@ -1,19 +1,24 @@
 @use "../../../variables.scss";
+
 .Basne {
   &__sidebar {
     width: 300px;
     display: flex;
 
-    @media screen and (max-width: 670px) {
-      width: 100%;
-    }
-
     &__header {
       text-align: center;
+
+      &__flower {
+        width: 2rem;
+        margin-left: 1rem;
+        top: 0.5rem;
+        right: 1px;
+      }
     }
 
     &__link {
       cursor: pointer;
+      position: relative;
       width: calc(100% - 1rem);
       padding-left: 1rem;
       font-weight: 800;
@@ -21,9 +26,6 @@
 
       &__selected {
         transition: color 0.3s;
-
-        background-color: white;
-        color: variables.$green;
       }
     }
 
@@ -32,15 +34,123 @@
       color: white;
     }
 
-    img {
+    &__flower {
       height: calc(100vh - 69px);
       position: absolute;
       z-index: 0;
+      right: 0;
+      top: 0;
     }
 
     &__content {
+      width: 300px;
+      max-width: 300px;
       position: relative;
       z-index: 1;
+    }
+  }
+
+  #sidebar {
+    @media screen and (max-width: 600px) {
+      display: none !important;
+    }
+  }
+
+  #popup {
+    @media screen and (min-width: 600px) {
+      display: none !important;
+    }
+  }
+
+  .Mobile {
+    &__sidebar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-top: 2rem;
+
+      &__overlay {
+        background-color: variables.$green;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+      }
+      &__menu {
+      }
+
+      &__next-or-prev-poem {
+        font-size: 1rem;
+        margin: 0;
+        padding: 0;
+        color: rgb(189, 185, 185);
+        width: 5rem;
+
+        &__left {
+          text-align: right;
+        }
+
+        &__right {
+          text-align: left;
+        }
+      }
+
+      &__header {
+        color: white;
+      }
+
+      &__link {
+        color: white;
+        padding: 0;
+        margin: 0;
+        padding-bottom: 0.5rem;
+      }
+
+      &__button {
+        background-color: transparent;
+        border: none;
+        font-size: 1.6rem;
+        width: 5rem;
+        margin: 0rem 1.5rem;
+
+        span {
+          color: white;
+        }
+      }
+    }
+  }
+
+  .Popup {
+    &__overlay {
+      position: absolute;
+      background-color: variables.$green;
+      top: 0;
+      width: 100%;
+      height: 100%;
+    }
+    &__header {
+      text-align: center;
+      color: white;
+    }
+
+    &__content {
+      display: grid;
+      font-size: 1rem;
+      color: white;
+      grid-template-columns: repeat(auto-fill, 100px);
+    }
+
+    &__basen {
+      margin: 0.4rem 1rem;
+      color: white;
+    }
+
+    &__button {
+      background-color: transparent;
+      border: none;
+      color: white;
+      font-size: 1.2rem;
+      margin: 1rem 1rem;
     }
   }
 }

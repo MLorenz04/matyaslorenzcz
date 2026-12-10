@@ -11,7 +11,7 @@ import { supabase } from "../hooks/database";
 /* Typy */
 import { Basen } from "./Components/Basne";
 
-/* Obrázka */
+/* Obrázek */
 import flower from "./Images/Flower.png";
 
 /* CSS */
@@ -24,6 +24,10 @@ import "./basne.css";
 export default function Basne() {
   const [basne, setBasne] = useState<Array<Basen>>([]);
   const [currentPoem, setCurrentPoem] = useState(basne[0]);
+
+  useEffect(() => {
+    setCurrentPoem(basne[0]);
+  }, [basne]);
 
   useEffect(() => {
     async function download_data() {
@@ -39,14 +43,25 @@ export default function Basne() {
       <Navbar />
 
       <div className="Basne__content">
-        <BasneSidebar basne={basne} outsideBasen={currentPoem} outsideBasenSetter={setCurrentPoem} />
+        <BasneSidebar
+          basne={basne}
+          outsideBasen={currentPoem}
+          outsideBasenSetter={setCurrentPoem}
+        />
 
         {currentPoem && (
-          <section>
+          <section className="Basne__basen">
             <h2 className="Basne__basen__heading">
               {" "}
-              <img className="Basne__basen__heading__flower" src={flower} />
-              {currentPoem.title} <img className="Basne__basen__heading__flower" src={flower} />
+              <img
+                className="Basne__basen__heading__flower"
+                src={flower}
+              />
+              {currentPoem.title}{" "}
+              <img
+                className="Basne__basen__heading__flower"
+                src={flower}
+              />
             </h2>
             <div className="Basne__basen__content">
               <pre>{currentPoem.content}</pre>
